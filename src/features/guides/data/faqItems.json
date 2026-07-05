@@ -1,0 +1,37 @@
+[
+  {
+    "id": "faq-anc-necessity",
+    "question": "Do I actually need active noise cancellation (ANC)?",
+    "question_pt": "Eu realmente preciso de cancelamento ativo de ruído (ANC)?",
+    "answer": "It depends on where you listen most. ANC earns its cost on flights, open-plan offices, and daily transit commutes, where it meaningfully reduces constant low-frequency noise. For a quiet home or short walks, a well-fitted pair with good passive isolation may already feel quiet enough, and skipping ANC frees up budget for build quality or sound tuning instead.",
+    "answer_pt": "Depende de onde você mais ouve música. O ANC compensa o custo em voos, escritórios abertos e deslocamentos diários de transporte público, onde reduz de forma significativa o ruído constante de baixa frequência. Para uma casa silenciosa ou caminhadas curtas, um par bem ajustado com bom isolamento passivo já pode parecer silencioso o suficiente, e abrir mão do ANC libera orçamento para qualidade de construção ou ajuste de som."
+  },
+  {
+    "id": "faq-wired-vs-wireless",
+    "question": "Should I buy wired or wireless headphones?",
+    "question_pt": "Devo comprar fones de ouvido com fio ou sem fio?",
+    "answer": "Wireless removes the cable and adds Bluetooth convenience, multi-device switching on some models, and a battery to manage. Wired headphones skip all of that in exchange for simpler setup, no charging, and typically better sound per dollar at the same price point, since none of the budget goes toward a battery or Bluetooth chip. Choose wireless for commuting and exercise, wired for a stationary desk or home setup.",
+    "answer_pt": "Os sem fio eliminam o cabo e trazem a conveniência do Bluetooth, troca entre múltiplos dispositivos em alguns modelos, e uma bateria para gerenciar. Os fones com fio dispensam tudo isso em troca de uma configuração mais simples, sem necessidade de carregar, e geralmente um som melhor pelo mesmo preço, já que nenhuma parte do orçamento vai para bateria ou chip Bluetooth. Escolha sem fio para deslocamentos e exercícios, com fio para uma mesa fixa ou uso em casa."
+  },
+  {
+    "id": "faq-warranty-fit",
+    "question": "What should I check about warranty and fit before buying?",
+    "question_pt": "O que devo verificar sobre garantia e ajuste antes de comprar?",
+    "answer": "Check the manufacturer's warranty length and whether it covers battery degradation specifically, since wireless earbud batteries wear down faster than the earpieces themselves. For fit, favor a retailer with a real return window — comfort and seal are nearly impossible to judge from a spec sheet or a few minutes in a store, and a proper long-session test is the only reliable check.",
+    "answer_pt": "Verifique o tempo de garantia do fabricante e se ela cobre especificamente a degradação da bateria, já que as baterias dos fones sem fio se desgastam mais rápido do que os próprios fones. Quanto ao ajuste, prefira um vendedor com um prazo real de devolução — conforto e vedação são quase impossíveis de avaliar por uma ficha técnica ou alguns minutos na loja, e um teste adequado de uso prolongado é a única verificação confiável."
+  },
+  {
+    "id": "faq-exercise-headphones",
+    "question": "What matters most in headphones for running or the gym?",
+    "question_pt": "O que mais importa em fones de ouvido para corrida ou academia?",
+    "answer": "Prioritize a secure fit that will not loosen with movement, an IPX4 water/sweat resistance rating or higher, and in-ear or open-ear designs over closed-back over-ear cups, which trap heat and can slide during motion. Battery life matters less here than fit and durability, since most workouts are far shorter than a full charge cycle.",
+    "answer_pt": "Priorize um encaixe seguro que não afrouxe com o movimento, uma classificação de resistência a água/suor IPX4 ou superior, e modelos intra-auriculares ou com desenho aberto em vez de conchas fechadas acima da orelha, que retêm calor e podem escorregar durante o movimento. A duração da bateria importa menos aqui do que o ajuste e a durabilidade, já que a maioria dos treinos é bem mais curta do que um ciclo completo de carga."
+  },
+  {
+    "id": "faq-battery-lifespan",
+    "question": "How long do headphone batteries actually last before they degrade?",
+    "question_pt": "Quanto tempo as baterias dos fones de ouvido realmente duram antes de se degradar?",
+    "answer": "Most true wireless earbud batteries noticeably shorten their per-charge playback time after roughly one to two years of daily use, since the small cells inside them go through hundreds of charge cycles. Over-ear wireless headphones with larger batteries tend to hold up longer. If a model's battery is not user-replaceable, factor that eventual decline into how long you expect the pair to last.",
+    "answer_pt": "A maioria das baterias de fones intra-auriculares totalmente sem fio reduz perceptivelmente o tempo de reprodução por carga depois de cerca de um a dois anos de uso diário, já que as pequenas células internas passam por centenas de ciclos de carga. Fones sem fio acima da orelha, com baterias maiores, costumam durar mais. Se a bateria de um modelo não for substituível pelo usuário, leve em conta esse declínio eventual ao estimar por quanto tempo o par deve durar."
+  }
+]

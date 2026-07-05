@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hl-over-ear",
+    "kind": "category",
+    "icon": "headphones",
+    "title": "Over-ear",
+    "title_pt": "Acima da orelha",
+    "description": "Roomy fit and typically the best isolation for home and studio listening.",
+    "description_pt": "Encaixe espaçoso e geralmente o melhor isolamento para ouvir em casa ou no estúdio.",
+    "actionLabel": "See over-ear options",
+    "actionLabel_pt": "Ver opções acima da orelha",
+    "actionTo": "/headphones"
+  },
+  {
+    "id": "hl-in-ear",
+    "kind": "category",
+    "icon": "ear",
+    "title": "In-ear",
+    "title_pt": "Intra-auricular",
+    "description": "Compact and pocketable, built for commuting, workouts, and travel.",
+    "description_pt": "Compactos e fáceis de levar no bolso, feitos para deslocamentos, treinos e viagens.",
+    "actionLabel": "See in-ear options",
+    "actionLabel_pt": "Ver opções intra-auriculares",
+    "actionTo": "/headphones"
+  },
+  {
+    "id": "hl-on-ear",
+    "kind": "category",
+    "icon": "headphones",
+    "title": "On-ear",
+    "title_pt": "Supra-auricular",
+    "description": "A lighter, more portable middle ground between in-ear and over-ear fit.",
+    "description_pt": "Um meio-termo mais leve e portátil entre o encaixe intra-auricular e o acima da orelha.",
+    "actionLabel": "See on-ear options",
+    "actionLabel_pt": "Ver opções supra-auriculares",
+    "actionTo": "/headphones"
+  },
+  {
+    "id": "hl-guides-cta",
+    "kind": "cta",
+    "icon": "book-open",
+    "title": "Not sure where to start?",
+    "title_pt": "Não sabe por onde começar?",
+    "description": "Our guides break down drivers, ANC, and comfort in plain language before you buy.",
+    "description_pt": "Nossos guias explicam drivers, cancelamento de ruído e conforto em linguagem simples antes de você comprar.",
+    "actionLabel": "Browse all guides",
+    "actionLabel_pt": "Ver todos os guias",
+    "actionTo": "/guides"
+  }
+]

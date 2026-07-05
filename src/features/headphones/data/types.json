@@ -1,0 +1,5 @@
+[
+  { "id": "in-ear", "label": "In-ear" },
+  { "id": "on-ear", "label": "On-ear" },
+  { "id": "over-ear", "label": "Over-ear" }
+]

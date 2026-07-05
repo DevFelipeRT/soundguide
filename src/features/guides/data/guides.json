@@ -1,0 +1,182 @@
+[
+  {
+    "id": "g-over-ear-vs-in-ear",
+    "title": "Over-Ear vs. In-Ear: Choosing Your Form Factor",
+    "title_pt": "Acima da Orelha vs. Intra-Auricular: Escolhendo o Formato Certo",
+    "subtitle": "Match the shape of your headphones to how and where you actually listen",
+    "subtitle_pt": "Combine o formato do seu fone com a forma e o lugar onde você realmente ouve música",
+    "slug": "over-ear-vs-in-ear",
+    "summary": "A side-by-side look at over-ear and in-ear headphones so you can pick the form factor that fits your commute, desk, or workout.",
+    "summary_pt": "Uma comparação direta entre fones acima da orelha e intra-auriculares para você escolher o formato ideal para o trajeto, a mesa de trabalho ou o treino.",
+    "description": "Form factor is the first real decision in any headphone purchase: over-ear cups and in-ear buds solve the same problem — getting sound to your ears — in very different ways, with different trade-offs for comfort, isolation, and portability.",
+    "description_pt": "O formato é a primeira decisão real em qualquer compra de fone de ouvido: as conchas acima da orelha e os fones intra-auriculares resolvem o mesmo problema — levar o som até seus ouvidos — de formas bem diferentes, com trocas distintas entre conforto, isolamento e portabilidade.",
+    "content": [
+      { "type": "heading", "text": "What actually differs between the two shapes", "text_pt": "O que realmente diferencia os dois formatos" },
+      { "type": "paragraph", "text": "Over-ear headphones fully enclose the ear with padded cups joined by a headband. In-ear headphones (earbuds) sit inside or just at the entrance of the ear canal. The physical difference drives almost every other trade-off: how much of the outside world you hear, how long you can wear them comfortably, and how easily they fit in a pocket.", "text_pt": "Os fones acima da orelha envolvem totalmente a orelha com conchas acolchoadas unidas por uma haste. Os fones intra-auriculares ficam dentro ou bem na entrada do canal auditivo. Essa diferença física determina quase todas as outras trocas: quanto do mundo externo você ouve, por quanto tempo consegue usá-los confortavelmente e quão facilmente cabem no bolso." },
+      { "type": "heading", "text": "Comfort and long listening sessions", "text_pt": "Conforto em sessões longas de escuta" },
+      { "type": "paragraph", "text": "Over-ear cups spread clamping force across a wider pad, which most people find more comfortable for sessions longer than an hour, especially with glasses or larger ears. In-ear buds are lighter and disappear from awareness once inserted correctly, but a poor tip size can cause pressure or soreness well before the same time mark.", "text_pt": "As conchas acima da orelha distribuem a força de aperto em uma almofada mais larga, o que a maioria das pessoas considera mais confortável em sessões acima de uma hora, especialmente com óculos ou orelhas maiores. Os fones intra-auriculares são mais leves e passam despercebidos depois de inseridos corretamente, mas uma ponta de tamanho errado pode causar pressão ou desconforto bem antes do mesmo tempo de uso." },
+      { "type": "list", "items": [
+        "Over-ear: better for long desk sessions and home listening",
+        "In-ear: better for commuting, exercise, and pocketability",
+        "Both: comfort depends heavily on getting the right fit or tip size"
+      ], "items_pt": [
+        "Acima da orelha: melhor para sessões longas na mesa de trabalho e escuta em casa",
+        "Intra-auricular: melhor para deslocamentos, exercícios e praticidade no bolso",
+        "Ambos: o conforto depende muito de conseguir o encaixe ou o tamanho de ponta certo"
+      ] },
+      { "type": "heading", "text": "Isolation and awareness of surroundings", "text_pt": "Isolamento e percepção do ambiente" },
+      { "type": "paragraph", "text": "Closed-back over-ear headphones passively block a meaningful amount of outside noise just from the padding covering the ear. Sealed in-ear tips can isolate just as well, sometimes better, because they seal directly inside the canal — but that same seal can feel unsafe on a bike or a busy street, where some awareness of traffic matters.", "text_pt": "Fones acima da orelha com conchas fechadas bloqueiam passivamente uma quantidade significativa de ruído externo apenas pelo acolchoamento que cobre a orelha. Pontas intra-auriculares seladas podem isolar igualmente bem, às vezes melhor, porque vedam diretamente dentro do canal — mas essa mesma vedação pode parecer insegura em uma bicicleta ou em uma rua movimentada, onde alguma percepção do trânsito importa." },
+      { "type": "highlight", "title": "Quick pick", "title_pt": "Escolha rápida", "text": "Choose over-ear for a stationary setup where comfort and sound quality matter most; choose in-ear for anything mobile where size and weight are the priority.", "text_pt": "Escolha acima da orelha para um uso estacionário onde conforto e qualidade sonora importam mais; escolha intra-auricular para qualquer uso móvel onde tamanho e peso são prioridade." }
+    ]
+  },
+  {
+    "id": "g-wireless-earbuds-guide",
+    "title": "A Beginner's Guide to True Wireless Earbuds",
+    "title_pt": "Um Guia para Iniciantes sobre Fones Totalmente Sem Fio",
+    "subtitle": "What the specs sheet actually means before you buy a pair",
+    "subtitle_pt": "O que a ficha técnica realmente significa antes de comprar um par",
+    "slug": "wireless-earbuds-guide",
+    "summary": "Battery life, codecs, and case charging explained in plain terms, so a spec sheet full of numbers turns into an actual buying decision.",
+    "summary_pt": "Duração da bateria, codecs e carregamento pelo estojo explicados em termos simples, para que uma ficha técnica cheia de números vire uma decisão de compra de verdade.",
+    "description": "True wireless earbuds dropped the cable between the two earpieces and the cable to your phone, but that convenience comes with its own vocabulary — codecs, case battery, and connection stability — that is worth understanding before buying.",
+    "description_pt": "Os fones totalmente sem fio eliminaram o cabo entre os dois lados e o cabo até o celular, mas essa conveniência vem com seu próprio vocabulário — codecs, bateria do estojo e estabilidade de conexão — que vale a pena entender antes de comprar.",
+    "content": [
+      { "type": "heading", "text": "Battery life: earbud time vs. total time", "text_pt": "Duração da bateria: tempo do fone vs. tempo total" },
+      { "type": "paragraph", "text": "Listings usually show two numbers: playback time per charge inside the earbuds themselves, and total time including recharges from the case. A pair advertised as \"6 + 24 hours\" plays for 6 hours before needing the case, and the case itself holds roughly three more full charges.", "text_pt": "Os anúncios geralmente mostram dois números: o tempo de reprodução por carga dentro dos próprios fones, e o tempo total incluindo as recargas pelo estojo. Um par anunciado como \"6 + 24 horas\" toca por 6 horas antes de precisar do estojo, e o próprio estojo comporta mais ou menos três cargas completas adicionais." },
+      { "type": "heading", "text": "Bluetooth codecs, briefly", "text_pt": "Codecs Bluetooth, em poucas palavras" },
+      { "type": "paragraph", "text": "A codec is the format audio is compressed into before it travels over Bluetooth. SBC is the baseline every device supports; AAC favors phones (especially recent ones); aptX and LDAC target higher-quality streaming on compatible Android phones. The codec matters less than a stable connection — a fancier codec on a flaky link sounds worse than a basic one that never stutters.", "text_pt": "Um codec é o formato em que o áudio é comprimido antes de viajar pelo Bluetooth. O SBC é a base que todo aparelho suporta; o AAC favorece celulares (especialmente os mais recentes); o aptX e o LDAC visam um streaming de qualidade mais alta em celulares Android compatíveis. O codec importa menos do que uma conexão estável — um codec mais sofisticado em uma conexão instável soa pior do que um básico que nunca falha." },
+      { "type": "list", "items": [
+        "SBC — universal fallback, works everywhere",
+        "AAC — solid choice for most phones",
+        "aptX / LDAC — higher quality, needs a supporting phone"
+      ], "items_pt": [
+        "SBC — alternativa universal, funciona em qualquer lugar",
+        "AAC — boa escolha para a maioria dos celulares",
+        "aptX / LDAC — qualidade mais alta, exige um celular compatível"
+      ] },
+      { "type": "heading", "text": "Fit and the seal that makes bass work", "text_pt": "Encaixe e a vedação que faz o grave funcionar" },
+      { "type": "paragraph", "text": "Most true wireless earbuds ship with two or three tip sizes. The right size seals the canal enough that bass response sounds full without you turning up the volume — a loose seal is the most common reason a pair sounds thin straight out of the box.", "text_pt": "A maioria dos fones totalmente sem fio vem com duas ou três pontas de tamanhos diferentes. O tamanho certo veda o canal o suficiente para que a resposta de graves soe cheia sem você precisar aumentar o volume — uma vedação frouxa é o motivo mais comum de um par soar fraco logo ao tirar da caixa." },
+      { "type": "highlight", "title": "Before you buy", "title_pt": "Antes de comprar", "text": "Check the case battery total, not just the earbud playback time, and confirm your phone's OS supports the codec the marketing leads with.", "text_pt": "Verifique a bateria total do estojo, não apenas o tempo de reprodução dos fones, e confirme se o sistema do seu celular suporta o codec destacado na propaganda." }
+    ]
+  },
+  {
+    "id": "g-noise-cancellation-explained",
+    "title": "Noise Cancellation Explained: ANC vs. Passive Isolation",
+    "title_pt": "Cancelamento de Ruído Explicado: ANC vs. Isolamento Passivo",
+    "subtitle": "Two different tools for a quiet ride, and when each one wins",
+    "subtitle_pt": "Duas ferramentas diferentes para um trajeto silencioso, e quando cada uma vence",
+    "slug": "noise-cancellation-explained",
+    "summary": "How active noise cancellation actually works, how it differs from a simple passive seal, and which situations call for one or the other.",
+    "summary_pt": "Como o cancelamento ativo de ruído realmente funciona, como ele difere de uma simples vedação passiva, e quais situações pedem um ou outro.",
+    "description": "\"Noise cancelling\" gets used loosely to describe two different things: active noise cancellation, which uses microphones and electronics to cancel sound waves, and passive isolation, which simply blocks sound with padding or a sealed tip.",
+    "description_pt": "\"Cancelamento de ruído\" é usado de forma genérica para descrever duas coisas diferentes: o cancelamento ativo de ruído, que usa microfones e eletrônica para cancelar ondas sonoras, e o isolamento passivo, que simplesmente bloqueia o som com acolchoamento ou uma ponta selada.",
+    "content": [
+      { "type": "heading", "text": "How active noise cancellation (ANC) works", "text_pt": "Como funciona o cancelamento ativo de ruído (ANC)" },
+      { "type": "paragraph", "text": "ANC microphones sample the noise around you and the headphones generate an inverted sound wave to cancel it out before it reaches your ear. It is most effective against steady, low-frequency sound — engine drone on a plane, the hum of an air conditioner, a train's rumble — and far less effective against sudden or high-pitched sound like voices or a doorbell.", "text_pt": "Os microfones do ANC captam o ruído ao redor e o fone gera uma onda sonora invertida para cancelá-lo antes que chegue ao seu ouvido. É mais eficaz contra sons constantes e de baixa frequência — o zumbido do motor de um avião, o ruído de um ar-condicionado, o barulho de um trem — e bem menos eficaz contra sons repentinos ou agudos, como vozes ou a campainha." },
+      { "type": "heading", "text": "Passive isolation, the low-tech alternative", "text_pt": "Isolamento passivo, a alternativa de baixa tecnologia" },
+      { "type": "paragraph", "text": "Passive isolation is simply the physical blocking of sound by a cushion or a sealed ear tip, with no electronics involved. It works evenly across all frequencies rather than favoring low ones, and it keeps working with the battery off.", "text_pt": "O isolamento passivo é simplesmente o bloqueio físico do som por uma almofada ou uma ponta selada, sem nenhuma eletrônica envolvida. Ele funciona de forma equilibrada em todas as frequências, em vez de favorecer as baixas, e continua funcionando mesmo com a bateria desligada." },
+      { "type": "list", "items": [
+        "ANC: best against constant low-frequency noise (planes, trains, AC hum)",
+        "Passive isolation: even blocking across all frequencies, no battery needed",
+        "Many headphones combine both for the strongest overall result"
+      ], "items_pt": [
+        "ANC: melhor contra ruído constante de baixa frequência (aviões, trens, zumbido de ar-condicionado)",
+        "Isolamento passivo: bloqueio uniforme em todas as frequências, sem precisar de bateria",
+        "Muitos fones combinam os dois para o melhor resultado geral"
+      ] },
+      { "type": "heading", "text": "When ANC is worth paying extra for", "text_pt": "Quando vale a pena pagar mais pelo ANC" },
+      { "type": "paragraph", "text": "If most of your listening happens in genuinely loud, steady environments — flights, open-plan offices, daily commutes on transit — ANC earns its keep. For quiet homes or short walks, the extra cost and the slight audio coloration some ANC systems introduce may not be worth it.", "text_pt": "Se a maior parte da sua escuta acontece em ambientes realmente barulhentos e constantes — voos, escritórios abertos, deslocamentos diários em transporte público — o ANC compensa o investimento. Para casas silenciosas ou caminhadas curtas, o custo extra e a leve alteração sonora que alguns sistemas de ANC introduzem podem não valer a pena." },
+      { "type": "highlight", "title": "Tip", "title_pt": "Dica", "text": "Try ANC headphones with it switched off before buying — a good passive seal on its own should already feel noticeably quiet.", "text_pt": "Experimente os fones com ANC desligado antes de comprar — uma boa vedação passiva sozinha já deve parecer perceptivelmente silenciosa." }
+    ]
+  },
+  {
+    "id": "g-budget-headphones-guide",
+    "title": "Best Budget Headphones: What to Look for Under $100",
+    "title_pt": "Melhores Fones de Ouvido Econômicos: O Que Procurar Abaixo de $100",
+    "subtitle": "Getting real value without chasing flagship features",
+    "subtitle_pt": "Obtendo valor real sem correr atrás de recursos premium",
+    "slug": "budget-headphones-guide",
+    "summary": "Where to spend and where to save when shopping under $100, and which flagship features matter least at this price.",
+    "summary_pt": "Onde gastar e onde economizar ao comprar abaixo de $100, e quais recursos premium importam menos nessa faixa de preço.",
+    "description": "Under $100, no headphone does everything well — the skill is knowing which trade-offs affect your actual daily use and which ones are just marketing checkboxes that will not matter to you.",
+    "description_pt": "Abaixo de $100, nenhum fone de ouvido faz tudo bem — a habilidade está em saber quais trocas afetam seu uso diário real e quais são apenas itens de marketing que não farão diferença para você.",
+    "content": [
+      { "type": "heading", "text": "What tends to hold up at this price", "text_pt": "O que costuma se manter bem nessa faixa de preço" },
+      { "type": "paragraph", "text": "Build quality, a comfortable fit, and a balanced sound signature are realistic to expect even in a budget pair. Manufacturers competing hard on price usually cut corners on extras rather than on the core listening experience, since a bad-sounding headphone gets returned.", "text_pt": "Qualidade de construção, um encaixe confortável e uma assinatura sonora equilibrada são expectativas realistas mesmo em um par econômico. Fabricantes que competem forte no preço costumam cortar custos nos extras, em vez de na experiência principal de escuta, já que um fone com som ruim é devolvido." },
+      { "type": "heading", "text": "What usually gets cut first", "text_pt": "O que costuma ser cortado primeiro" },
+      { "type": "paragraph", "text": "The features most often trimmed at this price are premium ANC (present but noticeably weaker than flagship versions), companion-app customization, and multi-device Bluetooth switching. None of these affect whether the headphone sounds good — they affect convenience.", "text_pt": "Os recursos mais frequentemente reduzidos nessa faixa de preço são o ANC premium (presente, mas perceptivelmente mais fraco que nas versões topo de linha), a personalização pelo aplicativo complementar e a troca de Bluetooth entre múltiplos dispositivos. Nenhum desses afeta se o fone soa bem — eles afetam a conveniência." },
+      { "type": "list", "items": [
+        "Prioritize: comfortable fit, balanced sound, sturdy hinges/cable",
+        "Deprioritize: flagship-tier ANC, elaborate app features",
+        "Watch for: return policy, since fit is hard to judge without trying"
+      ], "items_pt": [
+        "Priorize: encaixe confortável, som equilibrado, dobradiças/cabo resistentes",
+        "Deixe em segundo plano: ANC de nível topo de linha, recursos elaborados do aplicativo",
+        "Fique atento a: política de devolução, já que o encaixe é difícil de avaliar sem experimentar"
+      ] },
+      { "type": "heading", "text": "Wired vs. wireless at the same price point", "text_pt": "Com fio vs. sem fio na mesma faixa de preço" },
+      { "type": "paragraph", "text": "A wired pair at a given price almost always outperforms a wireless pair at the same price on pure sound quality, because none of the budget goes toward a battery, Bluetooth chip, or charging case. The trade-off is obvious: no cable freedom.", "text_pt": "Um par com fio em um determinado preço quase sempre supera um par sem fio no mesmo preço em qualidade sonora pura, porque nenhuma parte do orçamento vai para bateria, chip Bluetooth ou estojo de carregamento. A troca é óbvia: nenhuma liberdade de cabo." },
+      { "type": "highlight", "title": "Budget tip", "title_pt": "Dica de economia", "text": "If sound quality is the only priority and cable freedom does not matter, a wired pair stretches a tight budget further than a wireless one at the same price.", "text_pt": "Se a qualidade sonora é a única prioridade e a liberdade do cabo não importa, um par com fio rende mais em um orçamento apertado do que um sem fio no mesmo preço." }
+    ]
+  },
+  {
+    "id": "g-headphone-comfort-guide",
+    "title": "Comfort and Fit: Choosing Headphones for Long Listening Sessions",
+    "title_pt": "Conforto e Ajuste: Escolhendo Fones de Ouvido para Sessões Longas de Escuta",
+    "subtitle": "Small fit details that decide whether hour four feels fine or painful",
+    "subtitle_pt": "Pequenos detalhes de ajuste que decidem se a quarta hora é confortável ou dolorida",
+    "slug": "headphone-comfort-guide",
+    "summary": "Clamping force, pad material, and weight distribution — the details that separate a headphone you forget you're wearing from one you take off after an hour.",
+    "summary_pt": "Força de aperto, material das almofadas e distribuição de peso — os detalhes que separam um fone que você esquece que está usando de um que você tira depois de uma hora.",
+    "description": "Comfort during a four-hour work session or a long flight comes down to a handful of physical details — clamping force, pad material, and weight distribution — that specs sheets rarely mention but matter more than almost anything else.",
+    "description_pt": "O conforto durante uma sessão de trabalho de quatro horas ou um voo longo depende de alguns detalhes físicos — força de aperto, material das almofadas e distribuição de peso — que as fichas técnicas raramente mencionam, mas que importam mais do que quase qualquer outra coisa.",
+    "content": [
+      { "type": "heading", "text": "Clamping force: the number nobody publishes", "text_pt": "Força de aperto: o número que ninguém divulga" },
+      { "type": "paragraph", "text": "Clamping force is how firmly the headband presses the cups against your head. Too little and the headphones slide or leak bass; too much and it becomes a headache after an hour. Clamping force loosens slightly over weeks of use, so a pair that feels snug on day one from the box is not necessarily too tight.", "text_pt": "A força de aperto é o quanto a haste pressiona as conchas contra sua cabeça. Pouca força e o fone escorrega ou perde grave; força demais e vira dor de cabeça depois de uma hora. A força de aperto afrouxa levemente ao longo de semanas de uso, então um par que parece justo no primeiro dia fora da caixa não é necessariamente apertado demais." },
+      { "type": "heading", "text": "Pad material and heat", "text_pt": "Material das almofadas e calor" },
+      { "type": "paragraph", "text": "Memory foam pads wrapped in protein leather feel plush at first but trap heat during long sessions. Fabric or perforated pads breathe better and stay cooler, at a small cost to passive isolation, since fabric blocks less outside sound than a sealed leatherette pad.", "text_pt": "Almofadas de espuma viscoelástica revestidas em courino parecem macias no início, mas retêm calor em sessões longas. Almofadas de tecido ou perfuradas respiram melhor e ficam mais frescas, com um pequeno custo no isolamento passivo, já que o tecido bloqueia menos o som externo do que uma almofada selada de courino." },
+      { "type": "list", "items": [
+        "Memory foam + leatherette: plush, isolates well, runs warmer",
+        "Fabric/perforated pads: breathes better, isolates slightly less",
+        "Weight under roughly 250 g is comfortable for most people over hours"
+      ], "items_pt": [
+        "Espuma viscoelástica + courino: macia, isola bem, esquenta mais",
+        "Almofadas de tecido/perfuradas: respiram melhor, isolam um pouco menos",
+        "Peso abaixo de aproximadamente 250 g é confortável para a maioria das pessoas por horas"
+      ] },
+      { "type": "heading", "text": "Weight distribution matters more than total weight", "text_pt": "A distribuição de peso importa mais do que o peso total" },
+      { "type": "paragraph", "text": "Two headphones of the same total weight can feel completely different depending on where that weight sits. A headband that spreads pressure evenly across the top of the head feels lighter than a narrower band carrying the same weight on a smaller contact area.", "text_pt": "Dois fones com o mesmo peso total podem parecer completamente diferentes dependendo de onde esse peso está distribuído. Uma haste que distribui a pressão uniformemente pelo topo da cabeça parece mais leve do que uma haste mais estreita carregando o mesmo peso em uma área de contato menor." },
+      { "type": "highlight", "title": "Comfort check", "title_pt": "Teste de conforto", "text": "Wear any candidate pair continuously for at least twenty minutes in the store or during a return window before deciding — five minutes is not long enough to notice clamping fatigue.", "text_pt": "Use qualquer par candidato continuamente por pelo menos vinte minutos na loja ou durante o prazo de devolução antes de decidir — cinco minutos não são suficientes para perceber o cansaço causado pela força de aperto." }
+    ]
+  },
+  {
+    "id": "g-understanding-drivers-and-impedance",
+    "title": "Understanding Drivers and Impedance: A Sound Quality Primer",
+    "title_pt": "Entendendo Drivers e Impedância: Um Guia Básico de Qualidade Sonora",
+    "subtitle": "The two specs that actually predict how a headphone will sound and how loud it will get",
+    "subtitle_pt": "As duas especificações que realmente preveem como um fone vai soar e quão alto ele vai tocar",
+    "slug": "understanding-drivers-and-impedance",
+    "summary": "A plain-language explainer of driver size and impedance — what they mean, and whether that phone-friendly headphone will actually get loud enough.",
+    "summary_pt": "Uma explicação em linguagem simples sobre tamanho de driver e impedância — o que significam, e se aquele fone \"amigável para celular\" realmente vai ficar alto o suficiente.",
+    "description": "Driver size and impedance are two of the most quoted specs in headphone marketing, and also two of the most misunderstood — this guide explains what each one actually predicts about how a pair will sound and how it pairs with your gear.",
+    "description_pt": "Tamanho do driver e impedância são duas das especificações mais citadas no marketing de fones de ouvido, e também duas das mais mal compreendidas — este guia explica o que cada uma realmente prevê sobre como um par vai soar e como ele combina com seus equipamentos.",
+    "content": [
+      { "type": "heading", "text": "What a driver actually is", "text_pt": "O que um driver realmente é" },
+      { "type": "paragraph", "text": "The driver is the small speaker inside each earcup or earbud that converts an electrical signal into sound. Driver size (measured in millimeters) is often marketed as a quality indicator, but it mostly affects potential bass extension, not overall quality — a well-tuned small driver can outperform a poorly tuned larger one.", "text_pt": "O driver é o pequeno alto-falante dentro de cada concha ou fone que converte um sinal elétrico em som. O tamanho do driver (medido em milímetros) é frequentemente divulgado como um indicador de qualidade, mas ele afeta principalmente a extensão potencial dos graves, não a qualidade geral — um driver pequeno bem ajustado pode superar um maior mal ajustado." },
+      { "type": "heading", "text": "Impedance and why it decides what can drive the headphone", "text_pt": "Impedância e por que ela decide o que pode alimentar o fone" },
+      { "type": "paragraph", "text": "Impedance, measured in ohms, describes how much electrical resistance the driver presents. Low-impedance headphones (under roughly 32 ohms) reach comfortable volume straight from a phone or laptop. Higher-impedance headphones (over 100 ohms) need more voltage than a phone provides and are built for a dedicated headphone amplifier — plugged into a phone, they will sound noticeably quiet.", "text_pt": "A impedância, medida em ohms, descreve quanta resistência elétrica o driver apresenta. Fones de baixa impedância (abaixo de cerca de 32 ohms) atingem um volume confortável direto de um celular ou notebook. Fones de impedância mais alta (acima de 100 ohms) precisam de mais voltagem do que um celular fornece e são feitos para um amplificador de fone dedicado — ligados a um celular, vão soar perceptivelmente baixos." },
+      { "type": "list", "items": [
+        "Under ~32 ohms: works well straight from a phone",
+        "32–100 ohms: usually fine from a phone, benefits from a laptop or DAC",
+        "Over ~100 ohms: needs a dedicated amplifier to reach full volume"
+      ], "items_pt": [
+        "Abaixo de ~32 ohms: funciona bem direto de um celular",
+        "32–100 ohms: geralmente funciona bem de um celular, se beneficia de um notebook ou DAC",
+        "Acima de ~100 ohms: precisa de um amplificador dedicado para atingir o volume máximo"
+      ] },
+      { "type": "heading", "text": "Matching the spec sheet to your actual source", "text_pt": "Combinando a ficha técnica com sua fonte real" },
+      { "type": "paragraph", "text": "Before buying a headphone marketed on its driver size or impedance, check what it will actually be plugged into. A studio-oriented, high-impedance headphone bought to use with a phone will likely disappoint even though the spec sheet reads impressively.", "text_pt": "Antes de comprar um fone anunciado pelo tamanho do driver ou pela impedância, verifique a que ele realmente será conectado. Um fone de estúdio, de alta impedância, comprado para usar com um celular provavelmente vai decepcionar, mesmo que a ficha técnica pareça impressionante." },
+      { "type": "highlight", "title": "Rule of thumb", "title_pt": "Regra prática", "text": "If your source is a phone or laptop headphone jack (or Bluetooth), stay under 32 ohms unless you already own or plan to buy a headphone amplifier.", "text_pt": "Se sua fonte é a entrada de fone de um celular ou notebook (ou Bluetooth), fique abaixo de 32 ohms, a menos que você já tenha ou planeje comprar um amplificador de fone." }
+    ]
+  }
+]

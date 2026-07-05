@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "mainNavigation": "Main navigation",
+    "home": "Home",
+    "headphones": "Headphones",
+    "guides": "Guides",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "languageSwitcher": {
+    "groupLabel": "Language",
+    "switchToEnglish": "Switch to English",
+    "switchToPortuguese": "Switch to Portuguese"
+  },
+  "common": {
+    "closeDialog": "Close dialog",
+    "dismissNotification": "Dismiss notification"
+  },
+  "seo": {
+    "home": {
+      "title": "SoundGuide — Headphone guides, reviews, and recommendations",
+      "description": "SoundGuide helps you choose the right headphones with buying guides, reviews, and recommendations for every form factor and budget."
+    },
+    "headphones": {
+      "title": "Headphones catalog — SoundGuide",
+      "description": "Browse the SoundGuide headphone catalog: filter by type and sort by price or rating to find your next pair."
+    },
+    "guides": {
+      "title": "Guides | SoundGuide",
+      "description": "Search SoundGuide’s buying guides by title and find answers to frequently asked questions about choosing headphones."
+    },
+    "contact": {
+      "title": "Contact — SoundGuide",
+      "description": "Send SoundGuide a message — this form validates your input on the client and never contacts a server."
+    },
+    "notFound": {
+      "title": "Page not found — SoundGuide",
+      "description": "The page you were looking for does not exist. Return to the SoundGuide home page."
+    },
+    "guideNotFound": {
+      "title": "Guide not found — SoundGuide",
+      "description": "We couldn't find a guide at this address. Browse the full guide catalog instead."
+    }
+  },
+  "headphones": {
+    "pageHeading": "Headphones",
+    "pageIntro": "Compare the full catalog at a glance: filter by type, sort by price or rating, and open any card for the full review.",
+    "filterLabel": "Type",
+    "filterAriaLabel": "Filter by headphone type",
+    "allTypes": "All types",
+    "sortLabel": "Sort by",
+    "sortAriaLabel": "Sort headphones",
+    "emptyState": "No headphones match this filter.",
+    "close": "Close",
+    "imageAlt": "{{name}}",
+    "types": {
+      "In-ear": "In-ear",
+      "On-ear": "On-ear",
+      "Over-ear": "Over-ear"
+    },
+    "sortOptions": {
+      "featured": "Featured",
+      "type-asc": "Type: A–Z",
+      "price-asc": "Price: low to high",
+      "price-desc": "Price: high to low",
+      "rating-desc": "Rating: high to low",
+      "rating-asc": "Rating: low to high"
+    }
+  },
+  "guides": {
+    "pageHeading": "Guides",
+    "pageIntro": "Educational articles to help you understand headphone concepts and choose with confidence.",
+    "searchLabel": "Search guides by title",
+    "searchPlaceholder": "Try “wireless”, “noise”, or “budget”…",
+    "emptyState": "No guides match your search. Try a different keyword.",
+    "faqHeading": "Frequently asked questions",
+    "jumpToSectionAriaLabel": "Jump to section",
+    "jumpToSection": "Jump to a section",
+    "backToTop": "Back to top",
+    "backToGuides": "Back to the guides catalog",
+    "guideNotFoundTitle": "Guide not found",
+    "guideNotFoundDescription": "We couldn't find a guide at this address."
+  },
+  "home": {
+    "categoryHeading": "Explore by type",
+    "guidesHeading": "Guides to help you choose",
+    "featuredHeadphonesHeading": "Featured headphones",
+    "seeFullCatalog": "See the full catalog"
+  },
+  "contact": {
+    "pageHeading": "Contact",
+    "pageIntro": "Send SoundGuide a message. This is a simulated form — nothing is sent to a server.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "sendButton": "Send message",
+    "successTitle": "Message sent",
+    "successDescription": "Thanks for reaching out — this is a simulated submission, so no data was sent to a server.",
+    "toastSuccess": "Your message has been sent.",
+    "validation": {
+      "nameRequired": "Please enter your name.",
+      "nameMinLength": "Name must be at least {{min}} characters.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageRequired": "Please enter a message.",
+      "messageMinLength": "Message must be at least {{min}} characters."
+    }
+  },
+  "notFound": {
+    "pageTitle": "Page not found",
+    "pageDescription": "We couldn't find the page you were looking for.",
+    "backToHome": "Back to Home"
+  }
+}

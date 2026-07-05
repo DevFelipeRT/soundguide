@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "mainNavigation": "Navegação principal",
+    "home": "Início",
+    "headphones": "Fones de ouvido",
+    "guides": "Guias",
+    "contact": "Contato",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "languageSwitcher": {
+    "groupLabel": "Idioma",
+    "switchToEnglish": "Mudar para inglês",
+    "switchToPortuguese": "Mudar para português"
+  },
+  "common": {
+    "closeDialog": "Fechar diálogo",
+    "dismissNotification": "Dispensar notificação"
+  },
+  "seo": {
+    "home": {
+      "title": "SoundGuide — Guias, avaliações e recomendações de fones de ouvido",
+      "description": "O SoundGuide ajuda você a escolher os fones de ouvido certos com guias de compra, avaliações e recomendações para todo tipo de formato e orçamento."
+    },
+    "headphones": {
+      "title": "Catálogo de fones de ouvido — SoundGuide",
+      "description": "Navegue pelo catálogo de fones de ouvido do SoundGuide: filtre por tipo e ordene por preço ou avaliação para encontrar o próximo par."
+    },
+    "guides": {
+      "title": "Guias | SoundGuide",
+      "description": "Pesquise os guias de compra do SoundGuide por título e encontre respostas para perguntas frequentes sobre como escolher fones de ouvido."
+    },
+    "contact": {
+      "title": "Contato — SoundGuide",
+      "description": "Envie uma mensagem ao SoundGuide — este formulário valida sua entrada no navegador e nunca entra em contato com um servidor."
+    },
+    "notFound": {
+      "title": "Página não encontrada — SoundGuide",
+      "description": "A página que você procurava não existe. Volte para a página inicial do SoundGuide."
+    },
+    "guideNotFound": {
+      "title": "Guia não encontrado — SoundGuide",
+      "description": "Não encontramos um guia neste endereço. Navegue pelo catálogo completo de guias."
+    }
+  },
+  "headphones": {
+    "pageHeading": "Fones de ouvido",
+    "pageIntro": "Compare todo o catálogo rapidamente: filtre por tipo, ordene por preço ou avaliação e abra qualquer card para ver a avaliação completa.",
+    "filterLabel": "Tipo",
+    "filterAriaLabel": "Filtrar por tipo de fone de ouvido",
+    "allTypes": "Todos os tipos",
+    "sortLabel": "Ordenar por",
+    "sortAriaLabel": "Ordenar fones de ouvido",
+    "emptyState": "Nenhum fone de ouvido corresponde a este filtro.",
+    "close": "Fechar",
+    "imageAlt": "{{name}}",
+    "types": {
+      "In-ear": "Intra-auricular",
+      "On-ear": "Supra-auricular",
+      "Over-ear": "Acima da orelha"
+    },
+    "sortOptions": {
+      "featured": "Em destaque",
+      "type-asc": "Tipo: A–Z",
+      "price-asc": "Preço: menor para maior",
+      "price-desc": "Preço: maior para menor",
+      "rating-desc": "Avaliação: maior para menor",
+      "rating-asc": "Avaliação: menor para maior"
+    }
+  },
+  "guides": {
+    "pageHeading": "Guias",
+    "pageIntro": "Artigos educativos para ajudar você a entender conceitos sobre fones de ouvido e escolher com confiança.",
+    "searchLabel": "Pesquisar guias por título",
+    "searchPlaceholder": "Tente “sem fio”, “ruído” ou “orçamento”…",
+    "emptyState": "Nenhum guia corresponde à sua pesquisa. Tente uma palavra-chave diferente.",
+    "faqHeading": "Perguntas frequentes",
+    "jumpToSectionAriaLabel": "Ir para seção",
+    "jumpToSection": "Ir para uma seção",
+    "backToTop": "Voltar ao topo",
+    "backToGuides": "Voltar ao catálogo de guias",
+    "guideNotFoundTitle": "Guia não encontrado",
+    "guideNotFoundDescription": "Não encontramos um guia neste endereço."
+  },
+  "home": {
+    "categoryHeading": "Explore por tipo",
+    "guidesHeading": "Guias para ajudar você a escolher",
+    "featuredHeadphonesHeading": "Fones de ouvido em destaque",
+    "seeFullCatalog": "Ver o catálogo completo"
+  },
+  "contact": {
+    "pageHeading": "Contato",
+    "pageIntro": "Envie uma mensagem ao SoundGuide. Este é um formulário simulado — nada é enviado a um servidor.",
+    "nameLabel": "Nome",
+    "emailLabel": "E-mail",
+    "messageLabel": "Mensagem",
+    "sendButton": "Enviar mensagem",
+    "successTitle": "Mensagem enviada",
+    "successDescription": "Obrigado por entrar em contato — esta é uma submissão simulada, então nenhum dado foi enviado a um servidor.",
+    "toastSuccess": "Sua mensagem foi enviada.",
+    "validation": {
+      "nameRequired": "Por favor, informe seu nome.",
+      "nameMinLength": "O nome deve ter pelo menos {{min}} caracteres.",
+      "emailRequired": "Por favor, informe seu e-mail.",
+      "emailInvalid": "Por favor, informe um e-mail válido.",
+      "messageRequired": "Por favor, escreva uma mensagem.",
+      "messageMinLength": "A mensagem deve ter pelo menos {{min}} caracteres."
+    }
+  },
+  "notFound": {
+    "pageTitle": "Página não encontrada",
+    "pageDescription": "Não encontramos a página que você procurava.",
+    "backToHome": "Voltar para o início"
+  }
+}

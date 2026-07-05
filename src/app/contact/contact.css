@@ -1,0 +1,49 @@
+/*
+ * App-owned animations for the Contact page's jQuery post-validation effect
+ * (ARCHITECTURE.md section 5.1, design.md Component Decision 5). Scoped here
+ * rather than added to design-foundation's src/index.css token baseline — no
+ * color/spacing/token value is introduced, only two keyframes and the classes
+ * that trigger them. jQuery only toggles these classes; it never defines the
+ * animation itself.
+ */
+
+@keyframes shake {
+  10%,
+  90% {
+    transform: translateX(-1px);
+  }
+
+  20%,
+  80% {
+    transform: translateX(2px);
+  }
+
+  30%,
+  50%,
+  70% {
+    transform: translateX(-4px);
+  }
+
+  40%,
+  60% {
+    transform: translateX(4px);
+  }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes highlight-flash {
+  0% {
+    box-shadow: 0 0 0 0 var(--success);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+.highlight-flash {
+  animation: highlight-flash 1.2s ease-out;
+}

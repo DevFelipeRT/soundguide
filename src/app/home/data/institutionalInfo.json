@@ -1,0 +1,9 @@
+{
+  "name": "SoundGuide",
+  "tagline": "Find headphones you'll actually be glad you bought.",
+  "tagline_pt": "Encontre fones de ouvido dos quais você vai realmente gostar de ter comprado.",
+  "description": "SoundGuide brings together an honest headphone catalog and plain-language buying guides, so choosing your next pair of headphones stops being confusing. Compare real reviews, learn the terms that matter, and land on a pair that fits how you actually listen.",
+  "description_pt": "O SoundGuide reúne um catálogo honesto de fones de ouvido e guias de compra em linguagem simples, para que escolher seu próximo par de fones deixe de ser confuso. Compare avaliações reais, aprenda os termos que importam e encontre um par que combine com a forma como você realmente ouve música.",
+  "primaryAction": { "label": "Browse headphones", "label_pt": "Ver fones de ouvido", "to": "/headphones" },
+  "secondaryAction": { "label": "Read the guides", "label_pt": "Ler os guias", "to": "/guides" }
+}

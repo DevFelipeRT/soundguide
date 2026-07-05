@@ -1,0 +1,17 @@
+# SPA fallback for shared, Apache-based static hosting (ARCHITECTURE.md §6, §9;
+# design.md Component Decision 4). Serves index.html for any request that is
+# not an existing file or directory, so a hard refresh on an internal route
+# (e.g. /guides/some-slug) resolves client-side via createBrowserRouter
+# instead of a server 404.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Let requests for real files and directories pass through untouched.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Everything else falls back to the SPA entry point.
+  RewriteRule ^ index.html [L]
+</IfModule>
