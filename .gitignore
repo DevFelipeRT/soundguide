@@ -23,8 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-ARCHITECTURE.md
-PRODUCT.md
 AGENTS.md
 
 .agents/
