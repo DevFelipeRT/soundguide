@@ -1,23 +1,25 @@
 import { createBrowserRouter } from 'react-router-dom'
 import AppLayout from './layout/AppLayout.jsx'
-import Home from './pages/Home.jsx'
-import Headphones from './pages/Headphones.jsx'
-import Guides from './pages/Guides.jsx'
-import GuideArticle from './pages/GuideArticle.jsx'
-import Contact from './pages/Contact.jsx'
-import NotFound from './pages/NotFound.jsx'
+
+// Route-level code splitting: each page (and whatever it alone pulls in,
+// e.g. jQuery via Contact/GuideArticle) ships as its own chunk, fetched
+// only when that route is visited, instead of inflating the main bundle.
+const lazyPage = (importer) => async () => {
+  const { default: Component } = await importer()
+  return { Component }
+}
 
 const router = createBrowserRouter([
   {
     path: '/',
     element: <AppLayout />,
     children: [
-      { index: true, element: <Home /> },
-      { path: 'headphones', element: <Headphones /> },
-      { path: 'guides', element: <Guides /> },
-      { path: 'guides/:slug', element: <GuideArticle /> },
-      { path: 'contact', element: <Contact /> },
-      { path: '*', element: <NotFound /> },
+      { index: true, lazy: lazyPage(() => import('./pages/Home.jsx')) },
+      { path: 'headphones', lazy: lazyPage(() => import('./pages/Headphones.jsx')) },
+      { path: 'guides', lazy: lazyPage(() => import('./pages/Guides.jsx')) },
+      { path: 'guides/:slug', lazy: lazyPage(() => import('./pages/GuideArticle.jsx')) },
+      { path: 'contact', lazy: lazyPage(() => import('./pages/Contact.jsx')) },
+      { path: '*', lazy: lazyPage(() => import('./pages/NotFound.jsx')) },
     ],
   },
 ])
